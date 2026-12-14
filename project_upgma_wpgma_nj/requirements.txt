@@ -1,0 +1,7 @@
+# Bắt buộc (đã kiểm tra với Python 3.12; numpy 2.5, scipy 1.18, pandas 3.0, matplotlib 3.11)
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+matplotlib>=3.6
+# Tùy chọn: chỉ dùng cho ô đối chiếu Biopython trong notebook (mục 5)
+biopython>=1.80
